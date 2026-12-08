@@ -1,0 +1,240 @@
+row_type,tool_slug,tool_name,category,plan_name,currency,price_monthly,price_annual_per_month,volume_up_to,volume_unit,usage_limit,surcharges,price_note,source_url,verified_date
+plan,a2x,A2X,E-commerce Accounting,Shopify — Mini,USD,29.00,,,,"200 orders/mo, 1 store, 3 months history",,,https://www.a2xaccounting.com/shopify/pricing,2026-12-05
+plan,a2x,A2X,E-commerce Accounting,Shopify — Basic,USD,49.00,,,,"500 orders/mo, 6 months history",,,https://www.a2xaccounting.com/shopify/pricing,2026-12-05
+plan,a2x,A2X,E-commerce Accounting,Shopify — Professional,USD,85.00,,,,"2,000 orders/mo",,,https://www.a2xaccounting.com/shopify/pricing,2026-12-05
+plan,a2x,A2X,E-commerce Accounting,Shopify — Premium 5k,USD,125.00,,,,"5,000 orders/mo",Higher volumes: demo/quote,,https://www.a2xaccounting.com/shopify/pricing,2026-12-05
+plan,a2x,A2X,E-commerce Accounting,Walmart — from,USD,85.00,,,,,Starting price for the Walmart channel; volume limits not published,,https://www.a2xaccounting.com/pricing,2026-12-05
+plan,link-my-books,Link My Books,E-commerce Accounting,"Per order volume, 1 sales channel",USD,23.00,,,,100 orders/mo at the starting price; price rises with order volume,"Calculator examples with more channels: $43 for 500 orders on 2 channels, $78 for 2,000 orders on 3",,https://linkmybooks.com/pricing,2026-12-05
+tier,link-my-books,Link My Books,E-commerce Accounting,"Per order volume, 1 sales channel",USD,23.00,,100,orders,,"Calculator examples with more channels: $43 for 500 orders on 2 channels, $78 for 2,000 orders on 3",,https://linkmybooks.com/pricing,2026-12-05
+tier,link-my-books,Link My Books,E-commerce Accounting,"Per order volume, 1 sales channel",USD,35.00,,500,orders,,"Calculator examples with more channels: $43 for 500 orders on 2 channels, $78 for 2,000 orders on 3",,https://linkmybooks.com/pricing,2026-12-05
+tier,link-my-books,Link My Books,E-commerce Accounting,"Per order volume, 1 sales channel",USD,56.00,,2000,orders,,"Calculator examples with more channels: $43 for 500 orders on 2 channels, $78 for 2,000 orders on 3",,https://linkmybooks.com/pricing,2026-12-05
+plan,synder,Synder,E-commerce Accounting,Basic,USD,65.00,52.00,,,,Starting price; volume limits not published,,https://synder.com/pricing/,2026-12-05
+plan,synder,Synder,E-commerce Accounting,Essential,USD,129.00,103.00,,,,Starting price; volume limits not published,,https://synder.com/pricing/,2026-12-05
+plan,synder,Synder,E-commerce Accounting,Pro,USD,299.00,240.00,,,,Starting price; volume limits not published; sales quote above it,,https://synder.com/pricing/,2026-12-05
+plan,synder,Synder,E-commerce Accounting,Pro Max,USD,599.00,480.00,,,,Starting price; volume limits not published; sales quote above it,,https://synder.com/pricing/,2026-12-05
+plan,synder,Synder,E-commerce Accounting,Premium,USD,,,,,,Quote,Quote only,https://synder.com/pricing/,2026-12-05
+plan,aweber,AWeber,Email Marketing,Free,USD,0.00,0.00,,,"500 subscribers; 3,000 emails/mo; 1 landing page; 1 automation","no time limit, no credit card",,https://www.aweber.com/free.htm,2026-12-03
+plan,aweber,AWeber,Email Marketing,Lite,USD,15.00,12.50,,,0–500 subscribers; 10x subscriber sends/mo; 1 list; 3 landing pages,price scales with subscriber count,,https://www.aweber.com/pricing.htm,2026-12-03
+plan,aweber,AWeber,Email Marketing,Plus,USD,30.00,20.00,,,0–500 subscribers; 12x subscriber sends/mo; unlimited lists/automations,price scales with subscriber count,,https://www.aweber.com/pricing.htm,2026-12-03
+plan,aweber,AWeber,Email Marketing,Done For You,USD,30.00,20.00,,,0–500 subscribers,+$599 one-time setup fee ($79 promo on 2026-12-03),,https://www.aweber.com/pricing.htm,2026-12-03
+plan,constant-contact,Constant Contact,Email Marketing,Lite,USD,12.00,,,,0–500 contacts; 10x contacts sends/mo,overage $0.002 per send over allowance; price scales with contacts,,https://www.constantcontact.com/pricing,2026-12-03
+plan,constant-contact,Constant Contact,Email Marketing,Standard,USD,35.00,,,,0–500 contacts; 12x contacts sends/mo,overage $0.002 per send; annual prepay discount available,,https://www.constantcontact.com/pricing,2026-12-03
+plan,constant-contact,Constant Contact,Email Marketing,Premium,USD,80.00,,,,0–500 contacts; 24x contacts sends/mo,overage $0.002 per send,,https://www.constantcontact.com/pricing,2026-12-03
+plan,klaviyo,Klaviyo,Email Marketing,Free,USD,0.00,0.00,,,250 active profiles; 500 emails/mo,Reviews for 50 orders/mo; $5 mobile messages credit,,https://www.klaviyo.com/pricing,2026-12-03
+plan,klaviyo,Klaviyo,Email Marketing,Email,USD,20.00,,,,"500 active profiles; 5,000 emails/mo","price scales with active profiles up to 150,000+",,https://www.klaviyo.com/pricing,2026-12-03
+plan,klaviyo,Klaviyo,Email Marketing,"Email — 1,000 profiles",USD,30.00,,,,"1,000 active profiles; 10,000 emails/mo",,,https://www.klaviyo.com/pricing,2026-12-03
+plan,klaviyo,Klaviyo,Email Marketing,"Email — 1,500 profiles",USD,45.00,,,,"1,500 active profiles; 15,000 emails/mo",,,https://www.klaviyo.com/pricing,2026-12-03
+plan,klaviyo,Klaviyo,Email Marketing,Marketing (Email + SMS),USD,25.00,,,,500 active profiles,price scales with profiles; SMS credits separate,,https://www.klaviyo.com/pricing,2026-12-03
+plan,klaviyo,Klaviyo,Email Marketing,"Marketing (Email + SMS) — 1,000 profiles",USD,40.00,,,,"1,000 active profiles",,,https://www.klaviyo.com/pricing,2026-12-03
+plan,klaviyo,Klaviyo,Email Marketing,"Marketing (Email + SMS) — 1,500 profiles",USD,60.85,,,,"1,500 active profiles",,,https://www.klaviyo.com/pricing,2026-12-03
+plan,mailchimp,Mailchimp,Email Marketing,Free,USD,0.00,0.00,,,250 contacts; max 500 sends/mo (250/day),sending paused when limit exceeded,,https://mailchimp.com/pricing/marketing/compare-plans/?currency=USD,2026-12-03
+plan,mailchimp,Mailchimp,Email Marketing,Essentials,USD,13.00,,,,500 contacts; 10x contacts sends/mo; 3 seats,overages if contact/send limit exceeded; 14-day trial; SMS add-on,,https://mailchimp.com/pricing/marketing/?currency=USD,2026-12-03
+plan,mailchimp,Mailchimp,Email Marketing,Standard,USD,20.00,,,,500 contacts; 12x contacts sends/mo; 5 seats,"overages apply; 15% off on 10,000+ contacts",,https://mailchimp.com/pricing/marketing/?currency=USD,2026-12-03
+plan,mailchimp,Mailchimp,Email Marketing,Premium,USD,350.00,,,,"10,000 contacts; 15x contacts sends/mo; unlimited seats",Overages apply; first-year offer of $297.50/mo on annual billing (2026-12-03),,https://mailchimp.com/pricing/marketing/?currency=USD,2026-12-03
+plan,cin7,Cin7,Inventory Management,Standard,USD,349.00,,,,"6,000 sales orders/year",5 users; 2 integrations; MRP as an add-on,,https://www.cin7.com/pricing/,2026-12-05
+plan,cin7,Cin7,Inventory Management,Pro,USD,599.00,,,,"24,000 sales orders/year",10 users; 4 integrations; MRP included,,https://www.cin7.com/pricing/,2026-12-05
+plan,cin7,Cin7,Inventory Management,Advanced,USD,1199.00,,,,"120,000 sales orders/year",15 users; 6 integrations; advanced warehouse management,,https://www.cin7.com/pricing/,2026-12-05
+plan,cin7,Cin7,Inventory Management,Omni,USD,,,,,Custom,Contact sales for a quote,Custom pricing,https://www.cin7.com/pricing/,2026-12-05
+plan,finale-inventory,Finale Inventory,Inventory Management,Essentials,USD,499.00,,,,1–2 warehouses,no barcode WMS module; demo-led sales (Descartes Finale),,https://www.finaleinventory.com/pricing/,2026-12-03
+plan,finale-inventory,Finale Inventory,Inventory Management,Growth,USD,799.00,,,,multi-warehouse,Mobile Barcode WMS module included; email/phone/Zoom support,,https://www.finaleinventory.com/pricing/,2026-12-03
+plan,finale-inventory,Finale Inventory,Inventory Management,Enterprise,USD,,,,,high volume,"API and EDI; premium support, SLAs, dedicated AM",Custom pricing,https://www.finaleinventory.com/pricing/,2026-12-03
+plan,katana,Katana Cloud Inventory,Inventory Management,Free,USD,0.00,0.00,,,30 SKUs,unlimited users/integrations/locations; basic features; API,,https://katanamrp.com/pricing/,2026-12-03
+plan,katana,Katana Cloud Inventory,Inventory Management,Advantage,USD,,,,,unlimited SKUs,Custom pricing; one contract including setup,Custom pricing,https://katanamrp.com/pricing/,2026-12-03
+plan,shiphero,ShipHero,Inventory Management,Core,USD,,1250.00,,,"25,000 DTC shipments/year; annual contract","+$0.24 per shipment over allotment; one-time implementation from ~$5,000","$15,000/year",https://www.shiphero.com/pricing,2026-12-04
+plan,shiphero,ShipHero,Inventory Management,Growth,USD,,,,,Custom DTC and wholesale allotment,,Custom pricing,https://www.shiphero.com/pricing,2026-12-04
+plan,shiphero,ShipHero,Inventory Management,Enterprise,USD,,,,,"Multi-site, increased API capacity",,Custom pricing,https://www.shiphero.com/pricing,2026-12-04
+plan,unleashed,Unleashed,Inventory Management,Core,USD,399.00,366.00,,,100 sales orders/mo,Production & Manufacturing module $69/mo; order upgrades,,https://www.unleashedsoftware.com/pricing/,2026-12-04
+plan,unleashed,Unleashed,Inventory Management,Pro,USD,729.00,668.00,,,100 sales orders/mo,Order upgrades,,https://www.unleashedsoftware.com/pricing/,2026-12-04
+plan,unleashed,Unleashed,Inventory Management,Add-on: orders up to 500/mo,USD,70.00,,,,500 orders/mo,,,https://www.unleashedsoftware.com/pricing/,2026-12-04
+plan,unleashed,Unleashed,Inventory Management,"Add-on: orders up to 1,500/mo",USD,200.00,,,,"1,500 orders/mo",,,https://www.unleashedsoftware.com/pricing/,2026-12-04
+plan,unleashed,Unleashed,Inventory Management,"Add-on: orders up to 3,000/mo",USD,320.00,,,,"3,000 orders/mo",,,https://www.unleashedsoftware.com/pricing/,2026-12-04
+plan,unleashed,Unleashed,Inventory Management,Add-on: unlimited orders,USD,490.00,,,,Unlimited,,,https://www.unleashedsoftware.com/pricing/,2026-12-04
+plan,zoho-inventory,Zoho Inventory,Inventory Management,Free,USD,0.00,0.00,,,50 orders/mo,,,https://www.zoho.com/us/inventory/pricing/,2026-12-05
+plan,zoho-inventory,Zoho Inventory,Inventory Management,Standard,USD,39.00,29.00,,,500 orders/mo,"+500 orders: $9/mo billed monthly, $7.50/mo billed yearly; fewer features than Premium (no serial/batch tracking or barcode generation)",,https://www.zoho.com/us/inventory/pricing/,2026-12-06
+plan,zoho-inventory,Zoho Inventory,Inventory Management,Premium,USD,99.00,79.00,,,"3,000 orders/mo",Add-ons,,https://www.zoho.com/us/inventory/pricing/,2026-12-05
+plan,zoho-inventory,Zoho Inventory,Inventory Management,Plus,USD,159.00,129.00,,,"7,500 orders/mo",Add-ons,,https://www.zoho.com/us/inventory/pricing/,2026-12-05
+plan,zoho-inventory,Zoho Inventory,Inventory Management,Enterprise,USD,299.00,249.00,,,"15,000 orders/mo",Add-ons,,https://www.zoho.com/us/inventory/pricing/,2026-12-05
+plan,inflow-inventory,inFlow Inventory,Inventory Management,Lite,USD,129.00,99.00,,,,Add-ons as listed,,https://www.inflowinventory.com/software-pricing-inflow,2026-12-05
+plan,inflow-inventory,inFlow Inventory,Inventory Management,Core,USD,379.00,299.00,,,,Add-ons as listed,,https://www.inflowinventory.com/software-pricing-inflow,2026-12-05
+plan,inflow-inventory,inFlow Inventory,Inventory Management,Pro,USD,629.00,499.00,,,,"Team members, serial numbers, Stockroom add-ons",,https://www.inflowinventory.com/software-pricing-inflow,2026-12-05
+plan,inflow-inventory,inFlow Inventory,Inventory Management,Max,USD,879.00,699.00,,,,"Team members, Stockroom add-ons",,https://www.inflowinventory.com/software-pricing-inflow,2026-12-05
+plan,inflow-inventory,inFlow Inventory,Inventory Management,inFlow Manufacturing — StartUp,USD,199.00,169.00,,,,,,https://www.inflowinventory.com/software-pricing-inflow,2026-12-05
+plan,inflow-inventory,inFlow Inventory,Inventory Management,inFlow Manufacturing — Growth,USD,479.00,399.00,,,,,,https://www.inflowinventory.com/software-pricing-inflow,2026-12-05
+plan,basecom,Base.com,Multi-channel Listing,Freemium,USD,0.00,0.00,,,100 orders/mo,"1,000 products; 3 team profiles; hourly sync; 6-month data retention",,https://base.com/en-US/pricing/,2026-12-03
+plan,basecom,Base.com,Multi-channel Listing,Business,USD,99.00,,,,unlimited (per-order fee),$99 base fee + $0.49 per order; USD excl. sales tax,,https://base.com/en-US/pricing/,2026-12-03
+plan,basecom,Base.com,Multi-channel Listing,Enterprise,USD,,,,,"over 5,000 orders or $300K GMV/mo",custom pricing,Custom pricing,https://base.com/en-US/pricing/,2026-12-03
+plan,channeladvisor,ChannelAdvisor,Multi-channel Listing,Rithum (formerly ChannelAdvisor) — enterprise,USD,,,,,,No public pricing page; contact sales,Quote only,https://www.rithum.com/company/contact/,2026-12-03
+plan,goflow,Goflow,Multi-channel Listing,Core,USD,0.00,,,,500 orders/mo,Orders above 500 wait until next month,,https://goflow.com/pricing,2026-12-04
+plan,goflow,Goflow,Multi-channel Listing,Subscription — up to 500 seller-fulfilled orders,USD,499.00,,,,500 orders/mo,$0.25 per extra order,,https://goflow.com/pricing,2026-12-04
+plan,goflow,Goflow,Multi-channel Listing,"Subscription — 1,000–2,500 orders",USD,789.00,,,,"2,500 orders/mo",$0.25 per extra order,,https://goflow.com/pricing,2026-12-04
+plan,goflow,Goflow,Multi-channel Listing,"Subscription — 5,000 orders",USD,1149.00,,,,"5,000 orders/mo",$0.25 per extra order,,https://goflow.com/pricing,2026-12-04
+plan,goflow,Goflow,Multi-channel Listing,"Subscription — 10,000 orders",USD,1449.00,,,,"10,000 orders/mo",$0.25 per extra order,,https://goflow.com/pricing,2026-12-04
+plan,goflow,Goflow,Multi-channel Listing,Enterprise,USD,,,,,Custom,Custom pricing,Price not published,https://goflow.com/pricing,2026-12-04
+plan,linnworks,Linnworks,Multi-channel Listing,Tailored (quote),USD,,,,,priced on order volume,No percentage fees; add-on modules; guided onboarding included,Quote only,https://www.linnworks.com/pricing/,2026-12-03
+plan,list-perfectly,List Perfectly,Multi-channel Listing,Simple,USD,29.00,,,,25 background removals,,,https://listperfectly.com/pricing/,2026-12-05
+plan,list-perfectly,List Perfectly,Multi-channel Listing,Business,USD,49.00,,,,50 background removals,,,https://listperfectly.com/pricing/,2026-12-05
+plan,list-perfectly,List Perfectly,Multi-channel Listing,Pro,USD,69.00,,,,"1,500 background removals",,,https://listperfectly.com/pricing/,2026-12-05
+plan,list-perfectly,List Perfectly,Multi-channel Listing,Pro Plus,USD,99.00,,,,"3,000+ background removals",$99 and up; higher tiers available,,https://listperfectly.com/pricing/,2026-12-05
+plan,omniorders,OmniOrders,Multi-channel Listing,Essential,USD,59.00,,,,"300 orders/mo, 5 channels, 3 warehouses, 2 users","+$100 per extra 1,000 orders",,https://omniorders.com/pricing,2026-12-04
+plan,omniorders,OmniOrders,Multi-channel Listing,Standard,USD,329.00,,,,"1,000 orders/mo, unlimited products and users","+$100 per extra 1,000 orders",,https://omniorders.com/pricing,2026-12-04
+plan,omniorders,OmniOrders,Multi-channel Listing,Enterprise,USD,,,,,"6,000+ orders/mo",,Custom pricing,https://omniorders.com/pricing,2026-12-04
+plan,sellbrite,Sellbrite,Multi-channel Listing,Free,USD,0.00,0.00,,,30 orders/mo,FBA orders excluded from count; no add-ons,,https://www.sellbrite.com/pricing-pro/,2026-12-03
+plan,sellbrite,Sellbrite,Multi-channel Listing,Pro 100,USD,29.00,24.00,,,100 orders/mo,FBA integration add-on $19/mo,,https://www.sellbrite.com/pricing-pro/,2026-12-03
+plan,sellbrite,Sellbrite,Multi-channel Listing,Pro 500,USD,79.00,66.00,,,500 orders/mo,FBA integration add-on $19/mo,,https://www.sellbrite.com/pricing-pro/,2026-12-03
+plan,sellbrite,Sellbrite,Multi-channel Listing,Pro 2K,USD,179.00,149.00,,,"2,000 orders/mo",FBA integration add-on $19/mo; high-volume plans above 2k on request,,https://www.sellbrite.com/pricing-pro/,2026-12-03
+plan,veeqo,Veeqo,Multi-channel Listing,Shipping,USD,0.00,0.00,,,no shipment limit,free; unlimited users/warehouses/channels; postage only,,https://www.veeqo.com/pricing,2026-12-03
+plan,veeqo,Veeqo,Multi-channel Listing,Inventory,USD,19.00,,,,scales with monthly order volume,30-day trial; AI allowance tiers Standard/2x/6x priced higher,,https://www.veeqo.com/pricing,2026-12-03
+plan,veeqo,Veeqo,Multi-channel Listing,High Volume,USD,239.00,,,,scales with monthly order volume,dedicated account manager; NetSuite ERP,,https://www.veeqo.com/pricing,2026-12-03
+plan,vendoo,Vendoo,Multi-channel Listing,Starter,USD,14.99,12.49,,,Unlimited items,,,https://www.vendoo.co/pricing,2026-12-05
+plan,vendoo,Vendoo,Multi-channel Listing,Growth,USD,29.99,,,,"Bulk actions up to 240 listings, 300 background removals",,,https://www.vendoo.co/pricing,2026-12-05
+plan,vendoo,Vendoo,Multi-channel Listing,Pro,USD,59.99,49.99,,,"1,500 background removals",,,https://www.vendoo.co/pricing,2026-12-05
+plan,vendoo,Vendoo,Multi-channel Listing,Enterprise,USD,,,,,"1,000+ new listings/mo",Quote,Quote only,https://www.vendoo.co/pricing,2026-12-05
+plan,arka,Arka,Packaging,Custom packaging (per unit),USD,,,,,"Minimum 1-2 units, depending on product",Folding cartons from $0.35/unit; mailer boxes from $0.99/unit; no software subscription,No subscription,https://www.arka.com/,2026-12-03
+plan,printful,Printful,Print-on-Demand,Free,USD,0.00,0.00,,,unlimited orders (pay per product),product + fulfillment cost per order; unlimited stores,,https://www.printful.com/pricing,2026-12-03
+plan,printful,Printful,Print-on-Demand,Growth,USD,24.99,,,,unlimited,free once $12K/yr sales reached; up to 33% off product pricing; 14-day trial,,https://www.printful.com/pricing,2026-12-03
+plan,printful,Printful,Print-on-Demand,Enterprise,USD,,,,,high volume,dedicated success manager,Custom pricing,https://www.printful.com/pricing,2026-12-03
+plan,judge-me,Judge.me,Reviews & UGC,Free,USD,0.00,,,,No order limit; unlimited reviews,"Photo and video reviews, Google rich snippets, review widgets",,https://apps.shopify.com/judgeme,2026-12-05
+plan,judge-me,Judge.me,Reviews & UGC,Awesome,USD,15.00,,,,No order limit; unlimited reviews,"15-day free trial; AI, social and Google Shopping, all integrations",,https://apps.shopify.com/judgeme,2026-12-05
+plan,loox,Loox,Reviews & UGC,Beginner,USD,0.00,,,,500 orders/mo,,,https://apps.shopify.com/loox,2026-12-05
+tier,loox,Loox,Reviews & UGC,Beginner,USD,0.00,,500,orders,,,,https://apps.shopify.com/loox,2026-12-05
+plan,loox,Loox,Reviews & UGC,Convert,USD,49.99,,,,300 orders included,+$50 per additional 300 orders,,https://apps.shopify.com/loox,2026-12-05
+plan,loox,Loox,Reviews & UGC,Unlimited,USD,299.99,,,,Unlimited orders and review requests,,,https://loox.app/pricing,2026-12-05
+plan,stamped,Stamped,Reviews & UGC,Reviews,USD,23.00,,,,Up to 200 orders/mo at $23; price rises with order volume,"$99 up to 1,000 orders, $199 up to 5,000, $399 up to 20,000, $599 up to 50,000; unlimited orders $799",,https://website.stamped.io/pricing/,2026-12-06
+tier,stamped,Stamped,Reviews & UGC,Reviews,USD,23.00,,200,orders,,"$99 up to 1,000 orders, $199 up to 5,000, $399 up to 20,000, $599 up to 50,000; unlimited orders $799",,https://website.stamped.io/pricing/,2026-12-06
+tier,stamped,Stamped,Reviews & UGC,Reviews,USD,99.00,,1000,orders,,"$99 up to 1,000 orders, $199 up to 5,000, $399 up to 20,000, $599 up to 50,000; unlimited orders $799",,https://website.stamped.io/pricing/,2026-12-06
+tier,stamped,Stamped,Reviews & UGC,Reviews,USD,199.00,,5000,orders,,"$99 up to 1,000 orders, $199 up to 5,000, $399 up to 20,000, $599 up to 50,000; unlimited orders $799",,https://website.stamped.io/pricing/,2026-12-06
+tier,stamped,Stamped,Reviews & UGC,Reviews,USD,399.00,,20000,orders,,"$99 up to 1,000 orders, $199 up to 5,000, $399 up to 20,000, $599 up to 50,000; unlimited orders $799",,https://website.stamped.io/pricing/,2026-12-06
+tier,stamped,Stamped,Reviews & UGC,Reviews,USD,599.00,,50000,orders,,"$99 up to 1,000 orders, $199 up to 5,000, $399 up to 20,000, $599 up to 50,000; unlimited orders $799",,https://website.stamped.io/pricing/,2026-12-06
+plan,stamped,Stamped,Reviews & UGC,Reviews (unlimited orders),USD,799.00,,,,No order limit,,,https://website.stamped.io/pricing/,2026-12-06
+plan,stamped,Stamped,Reviews & UGC,Repeat,USD,299.00,,,,"1,001 to 5,000 orders/mo at $299; not offered on the 200 and 1,000-order tiers; billed on top of Reviews","$499 up to 20,000 orders, $999 up to 50,000; unlimited orders $1,999",,https://website.stamped.io/pricing/,2026-12-06
+tier,stamped,Stamped,Reviews & UGC,Repeat,USD,299.00,,5000,orders,,"$499 up to 20,000 orders, $999 up to 50,000; unlimited orders $1,999",,https://website.stamped.io/pricing/,2026-12-06
+tier,stamped,Stamped,Reviews & UGC,Repeat,USD,499.00,,20000,orders,,"$499 up to 20,000 orders, $999 up to 50,000; unlimited orders $1,999",,https://website.stamped.io/pricing/,2026-12-06
+tier,stamped,Stamped,Reviews & UGC,Repeat,USD,999.00,,50000,orders,,"$499 up to 20,000 orders, $999 up to 50,000; unlimited orders $1,999",,https://website.stamped.io/pricing/,2026-12-06
+plan,stamped,Stamped,Reviews & UGC,Repeat (unlimited orders),USD,1999.00,,,,No order limit; billed on top of Reviews,,,https://website.stamped.io/pricing/,2026-12-06
+plan,yotpo,Yotpo,Reviews & UGC,Reviews & UGC — Free,USD,0.00,,,,Up to 50 orders/mo,Limited free plan; listed on the Shopify App Store,,https://apps.shopify.com/yotpo-social-reviews,2026-12-05
+plan,yotpo,Yotpo,Reviews & UGC,Reviews & UGC — Starter,USD,15.00,,,,"50 to 1,000 orders/mo; price rises with volume",Self-serve,,https://www.yotpo.com/pricing/,2026-12-05
+tier,yotpo,Yotpo,Reviews & UGC,Reviews & UGC — Starter,USD,15.00,,50,orders,,Self-serve,,https://www.yotpo.com/pricing/,2026-12-05
+tier,yotpo,Yotpo,Reviews & UGC,Reviews & UGC — Starter,USD,24.00,,100,orders,,Self-serve,,https://www.yotpo.com/pricing/,2026-12-05
+tier,yotpo,Yotpo,Reviews & UGC,Reviews & UGC — Starter,USD,59.00,,250,orders,,Self-serve,,https://www.yotpo.com/pricing/,2026-12-05
+tier,yotpo,Yotpo,Reviews & UGC,Reviews & UGC — Starter,USD,89.00,,500,orders,,Self-serve,,https://www.yotpo.com/pricing/,2026-12-05
+tier,yotpo,Yotpo,Reviews & UGC,Reviews & UGC — Starter,USD,129.00,,1000,orders,,Self-serve,,https://www.yotpo.com/pricing/,2026-12-05
+plan,yotpo,Yotpo,Reviews & UGC,Reviews & UGC — Pro,USD,119.00,,,,"250 to 7,000 orders/mo; price rises with volume",Product Sampling add-on,,https://www.yotpo.com/pricing/,2026-12-06
+tier,yotpo,Yotpo,Reviews & UGC,Reviews & UGC — Pro,USD,119.00,,250,orders,,Product Sampling add-on,,https://www.yotpo.com/pricing/,2026-12-06
+tier,yotpo,Yotpo,Reviews & UGC,Reviews & UGC — Pro,USD,169.00,,500,orders,,Product Sampling add-on,,https://www.yotpo.com/pricing/,2026-12-06
+tier,yotpo,Yotpo,Reviews & UGC,Reviews & UGC — Pro,USD,269.00,,1000,orders,,Product Sampling add-on,,https://www.yotpo.com/pricing/,2026-12-06
+tier,yotpo,Yotpo,Reviews & UGC,Reviews & UGC — Pro,USD,299.00,,2000,orders,,Product Sampling add-on,,https://www.yotpo.com/pricing/,2026-12-06
+tier,yotpo,Yotpo,Reviews & UGC,Reviews & UGC — Pro,USD,329.00,,3000,orders,,Product Sampling add-on,,https://www.yotpo.com/pricing/,2026-12-06
+tier,yotpo,Yotpo,Reviews & UGC,Reviews & UGC — Pro,USD,379.00,,5000,orders,,Product Sampling add-on,,https://www.yotpo.com/pricing/,2026-12-06
+tier,yotpo,Yotpo,Reviews & UGC,Reviews & UGC — Pro,USD,429.00,,7000,orders,,Product Sampling add-on,,https://www.yotpo.com/pricing/,2026-12-06
+plan,yotpo,Yotpo,Reviews & UGC,Reviews & UGC — Premium,USD,,,,,custom,custom quote,Custom pricing,https://www.yotpo.com/pricing/,2026-12-05
+plan,amplifier,Amplifier,Shipping Software,Account,USD,100.00,,,,No order minimum,+$2.15 per order and $0.95 per item up to 100 orders/mo,,https://amplifier.com/pricing,2026-12-04
+plan,easypost,EasyPost,Shipping Software,Wallet carriers,USD,0.00,,,,Unlimited labels,,,https://www.easypost.com/pricing,2026-12-04
+plan,easypost,EasyPost,Shipping Software,Bring your own carrier accounts,USD,20.00,,,,Unlimited labels,+$0.08 per label,,https://www.easypost.com/pricing,2026-12-04
+plan,easypost,EasyPost,Shipping Software,Enterprise,USD,,,,,,,Custom pricing,https://www.easypost.com/pricing,2026-12-04
+plan,easyship,Easyship,Shipping Software,Free,USD,0.00,0.00,,,50 shipments/mo,1 user; no own courier accounts,,https://www.easyship.com/plans,2026-12-03
+plan,easyship,Easyship,Shipping Software,Plus,USD,29.00,23.20,,,500 shipments/mo,annual saves 20%; 3 users; 1 own courier account at $0.05/label,,https://www.easyship.com/plans,2026-12-03
+plan,easyship,Easyship,Shipping Software,Premier,USD,69.00,55.20,,,"2,500 shipments/mo",annual saves 20%; 5 users; 2 own courier accounts at $0.04/label,,https://www.easyship.com/plans,2026-12-03
+plan,easyship,Easyship,Shipping Software,Scale,USD,99.00,79.20,,,"5,000 shipments/mo",annual saves 20%; 8 users; 3 own courier accounts at $0.03/label,,https://www.easyship.com/plans,2026-12-03
+plan,myparcel,MyParcel,Shipping Software,Standaard,EUR,,,,,No subscription; pay per label,"Rates for 1,000-2,499 parcels/yr; add-ons MyContracts from €10/mo, MyOrders and MyReturns from €20/mo","€5.90 per parcel (UPS, excl. VAT)",https://www.myparcel.com/nl-NL/tarieven,2026-12-05
+plan,ordoro,Ordoro,Shipping Software,Shipping Essential,USD,0.00,,,,"100 labels/mo; 1 channel, 1 user",Account locks above 100 labels until the next cycle or an upgrade,,https://www.ordoro.com/pricing,2026-12-05
+tier,ordoro,Ordoro,Shipping Software,Shipping Essential,USD,0.00,,100,labels,,Account locks above 100 labels until the next cycle or an upgrade,,https://www.ordoro.com/pricing,2026-12-05
+plan,ordoro,Ordoro,Shipping Software,Shipping Advanced,USD,59.00,,,,"3,000 labels/mo","+$30 per extra 1,000 labels; 5 channels; unlimited users",,https://www.ordoro.com/pricing,2026-12-05
+tier,ordoro,Ordoro,Shipping Software,Shipping Advanced,USD,59.00,,3000,labels,,"+$30 per extra 1,000 labels; 5 channels; unlimited users",,https://www.ordoro.com/pricing,2026-12-05
+plan,ordoro,Ordoro,Shipping Software,Shipping Premium,USD,149.00,,,,Unlimited labels,"Own carrier accounts: first 1,000 labels included, then $30 per 1,000",,https://www.ordoro.com/pricing,2026-12-05
+plan,ordoro,Ordoro,Shipping Software,Inventory Advanced,USD,349.00,,,,"1,000 orders/mo","+$100 per extra 1,000 orders; kitting; QuickBooks Online",,https://www.ordoro.com/pricing,2026-12-05
+plan,ordoro,Ordoro,Shipping Software,Inventory Premium,USD,499.00,,,,"1,000 orders/mo","+$100 per extra 1,000 orders; purchase orders, BOM, manufacturing orders",,https://www.ordoro.com/pricing,2026-12-05
+plan,ordoro,Ordoro,Shipping Software,Dropshipping Advanced,USD,299.00,,,,"1,000 dropshipments/mo","+$100 per extra 1,000 dropshipments",,https://www.ordoro.com/pricing,2026-12-05
+plan,ordoro,Ordoro,Shipping Software,Dropshipping Premium,USD,,,,,Custom,Supplier feeds and vendor portals,Custom pricing,https://www.ordoro.com/pricing,2026-12-05
+plan,packlink-pro,Packlink PRO,Shipping Software,Packlink PRO,EUR,0.00,,,,No subscription; pay per shipment,Postage only; carrier rates vary by country,,https://www.packlink.com/en-GB/how-it-works-pro/,2026-12-05
+plan,pirate-ship,Pirate Ship,Shipping Software,Free,USD,0.00,,,,Unlimited labels (USPS and UPS only),,,https://www.pirateship.com/,2026-12-04
+plan,pitneyship,PitneyShip,Shipping Software,PitneyShip $0/month,USD,0.00,,,,Unlimited stamps and labels,5% usage fee on shipping and stamp transactions; postage,,https://www.pitneybowes.com/us/shipping-software.html,2026-12-04
+plan,pitneyship,PitneyShip,Shipping Software,Ecommerce Plus (add-on),USD,,,,,,Price not published,Price not published,https://www.pitneybowes.com/us/shipping-software.html,2026-12-04
+plan,red-stag,Red Stag Fulfillment,Shipping Software,Fulfillment,USD,,,,,Month-to-month or long-term contract,,Quote only,https://redstagfulfillment.com/pricing/,2026-12-05
+plan,sendcloud,Sendcloud,Shipping Software,Free,USD,0.00,0.00,,,20 parcels/mo,EUR pricing (no USD list price); Sendcloud rates only,,https://www.sendcloud.com/pricing/,2026-12-03
+plan,sendcloud,Sendcloud,Shipping Software,Lite,EUR,28.00,22.40,,,"4,800 labels/yr",+€0.10 per label; 3 users; 3 integrations; yearly -20%,,https://www.sendcloud.com/pricing/,2026-12-03
+plan,sendcloud,Sendcloud,Shipping Software,Growth,EUR,87.00,69.60,,,"12,000 labels/yr",+€0.09 per label; 5 users; yearly -20%,,https://www.sendcloud.com/pricing/,2026-12-03
+plan,sendcloud,Sendcloud,Shipping Software,Premium,EUR,175.00,140.00,,,"120,000 labels/yr",+€0.08 per label; 10 users; yearly -20%,,https://www.sendcloud.com/pricing/,2026-12-03
+plan,sendcloud,Sendcloud,Shipping Software,Pro,EUR,639.00,511.20,,,unlimited,+€0.07 per label; unlimited users; yearly -20%,,https://www.sendcloud.com/pricing/,2026-12-03
+plan,shipbob,ShipBob,Shipping Software,Outsourced fulfillment,USD,,,,,"Quote tiers from 1-200 to 50,000+ shipments/mo","fees: implementation, receiving, storage, pick/pack/ship per order; no public list price",Quote only,https://www.shipbob.com/pricing/,2026-12-03
+plan,shipbob,ShipBob,Shipping Software,WMS (own warehouse),USD,,,,,,software quote on request,Quote only,https://www.shipbob.com/pricing/,2026-12-03
+plan,shipcalm,ShipCalm,Shipping Software,DTC platform,USD,,,,,,"+$2.65 per order, +$0.95 per item",$49/week,https://www.shipcalm.com/pricing-details/,2026-12-04
+plan,shipcalm,ShipCalm,Shipping Software,B2B platform,USD,,,,,,,$89/week,https://www.shipcalm.com/pricing-details/,2026-12-04
+plan,shipcalm,ShipCalm,Shipping Software,Omnichannel platform,USD,,,,,,,$119/week,https://www.shipcalm.com/pricing-details/,2026-12-04
+plan,shipmonk,ShipMonk,Shipping Software,Fulfillment,USD,,,,,"Monthly minimum: order volume x first-item pick fee, less 20%",,Quote only,https://www.shipmonk.com/pricing,2026-12-05
+plan,shiprelay,ShipRelay,Shipping Software,Fulfillment,USD,,,,,,,Quote only,https://shiprelay.com/pricing/,2026-12-04
+plan,shiprush,ShipRush,Shipping Software,Express,USD,9.95,,,,Unlimited shipments; 3 users,+3 users for $9.95/mo; discounted carrier rates,,https://shiprush.com/pricing/,2026-12-05
+plan,shiprush,ShipRush,Shipping Software,Speedy,USD,29.95,,,,Unlimited shipments; 3 users,"+3 users for $29.95/mo; own carrier rates, Amazon, QuickBooks",,https://shiprush.com/pricing/,2026-12-05
+plan,shiprush,ShipRush,Shipping Software,Warehouse,USD,99.95,,,,Unlimited shipments; 3 users,"+3 users for $99.95/mo; LTL freight, NetSuite rating",,https://shiprush.com/pricing/,2026-12-05
+plan,shiprush,ShipRush,Shipping Software,Enterprise/OEM,USD,,,,,Unlimited shipments; APIs,,Custom pricing,https://shiprush.com/pricing/,2026-12-05
+plan,shipstation,ShipStation,Shipping Software,Starter,USD,14.99,11.99,,,"50 to 5,000 shipments/mo; price rises with volume",3 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Starter,USD,14.99,11.99,50,shipments,,3 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Starter,USD,29.99,23.99,100,shipments,,3 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Starter,USD,39.99,31.99,500,shipments,,3 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Starter,USD,79.99,63.99,1000,shipments,,3 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Starter,USD,119.99,95.99,2000,shipments,,3 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Starter,USD,174.99,139.99,5000,shipments,,3 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+plan,shipstation,ShipStation,Shipping Software,Standard,USD,29.99,23.99,,,"50 to 100,000 shipments/mo; price rises with volume",10 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Standard,USD,29.99,23.99,50,shipments,,10 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Standard,USD,59.99,47.99,100,shipments,,10 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Standard,USD,89.99,71.99,500,shipments,,10 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Standard,USD,149.99,119.99,1000,shipments,,10 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Standard,USD,174.99,139.99,2000,shipments,,10 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Standard,USD,249.99,199.99,5000,shipments,,10 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Standard,USD,349.99,279.99,7500,shipments,,10 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Standard,USD,449.99,359.99,10000,shipments,,10 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Standard,USD,649.99,519.99,15000,shipments,,10 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Standard,USD,799.99,639.99,20000,shipments,,10 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Standard,USD,1149.99,919.99,30000,shipments,,10 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Standard,USD,1499.99,1199.99,40000,shipments,,10 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Standard,USD,1849.99,1479.99,50000,shipments,,10 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Standard,USD,2799.99,2239.99,75000,shipments,,10 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Standard,USD,3599.99,2879.99,100000,shipments,,10 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+plan,shipstation,ShipStation,Shipping Software,Premium,USD,349.99,279.99,,,"50 to 100,000 shipments/mo; price rises with volume",15 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Premium,USD,349.99,279.99,50,shipments,,15 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Premium,USD,399.99,319.99,100,shipments,,15 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Premium,USD,449.99,359.99,500,shipments,,15 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Premium,USD,599.99,479.99,1000,shipments,,15 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Premium,USD,699.99,559.99,2000,shipments,,15 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Premium,USD,799.99,639.99,5000,shipments,,15 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Premium,USD,949.99,759.99,7500,shipments,,15 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Premium,USD,1099.99,879.99,10000,shipments,,15 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Premium,USD,1349.99,1079.99,15000,shipments,,15 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Premium,USD,1499.99,1199.99,20000,shipments,,15 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Premium,USD,2249.99,1799.99,30000,shipments,,15 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Premium,USD,2999.99,2399.99,40000,shipments,,15 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Premium,USD,3749.99,2999.99,50000,shipments,,15 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Premium,USD,5699.99,4559.99,75000,shipments,,15 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+tier,shipstation,ShipStation,Shipping Software,Premium,USD,7499.99,5999.99,100000,shipments,,15 users; annual billing 20% off; no per-label fee; postage and insurance extra,,https://www.shipstation.com/pricing/,2026-12-03
+plan,shipworks,ShipWorks,Shipping Software,Ecommerce Professional,USD,189.00,,,,"5,000 shipments/mo",Unlimited users and computers; 1 ship-from location; Windows only,,https://www.shipworks.com/pricing/,2026-12-05
+tier,shipworks,ShipWorks,Shipping Software,Ecommerce Professional,USD,189.00,,5000,shipments,,Unlimited users and computers; 1 ship-from location; Windows only,,https://www.shipworks.com/pricing/,2026-12-05
+plan,shipworks,ShipWorks,Shipping Software,Warehouse Essential,USD,389.00,,,,"12,000 shipments/mo",Unlimited users; 2+ locations; order routing; pick-pack verification,,https://www.shipworks.com/pricing/,2026-12-05
+tier,shipworks,ShipWorks,Shipping Software,Warehouse Essential,USD,389.00,,12000,shipments,,Unlimited users; 2+ locations; order routing; pick-pack verification,,https://www.shipworks.com/pricing/,2026-12-05
+plan,shipworks,ShipWorks,Shipping Software,Warehouse Professional,USD,639.00,,,,"25,000 shipments/mo",Unlimited users; same features as Warehouse Essential,,https://www.shipworks.com/pricing/,2026-12-05
+tier,shipworks,ShipWorks,Shipping Software,Warehouse Professional,USD,639.00,,25000,shipments,,Unlimited users; same features as Warehouse Essential,,https://www.shipworks.com/pricing/,2026-12-05
+plan,shipworks,ShipWorks,Shipping Software,Warehouse Elite,USD,799.00,,,,"50,000 shipments/mo","Unlimited users; above 50,000 on a quote",,https://www.shipworks.com/pricing/,2026-12-05
+tier,shipworks,ShipWorks,Shipping Software,Warehouse Elite,USD,799.00,,50000,shipments,,"Unlimited users; above 50,000 on a quote",,https://www.shipworks.com/pricing/,2026-12-05
+plan,shippingeasy,ShippingEasy,Shipping Software,Starter,USD,0.00,,,,25 shipments/mo,Own carrier account +$5/mo,,https://shippingeasy.com/pricing/,2026-12-04
+plan,shippingeasy,ShippingEasy,Shipping Software,Growth,USD,19.99,,,,26–200 shipments/mo,Own carrier account +$10/mo,,https://shippingeasy.com/pricing/,2026-12-04
+plan,shippingeasy,ShippingEasy,Shipping Software,Basic,USD,29.99,,,,201–500 shipments/mo,Own carrier account +$15/mo,,https://shippingeasy.com/pricing/,2026-12-04
+plan,shippingeasy,ShippingEasy,Shipping Software,Plus,USD,49.99,,,,"501–1,500 shipments/mo",Own carrier account +$20/mo,,https://shippingeasy.com/pricing/,2026-12-04
+plan,shippingeasy,ShippingEasy,Shipping Software,Select,USD,69.99,,,,"1,501–3,000 shipments/mo",Own carrier account +$40/mo,,https://shippingeasy.com/pricing/,2026-12-04
+plan,shippingeasy,ShippingEasy,Shipping Software,Premium,USD,119.99,,,,"3,001–6,000 shipments/mo",Own carrier account +$60/mo,,https://shippingeasy.com/pricing/,2026-12-04
+plan,shippingeasy,ShippingEasy,Shipping Software,Enterprise,USD,189.99,,,,"6,001–10,000 shipments/mo",Own carrier account +$80/mo,,https://shippingeasy.com/pricing/,2026-12-04
+plan,shippo,Shippo,Shipping Software,Starter,USD,0.00,0.00,,,30 labels/mo,$0.05 per label when using your own carrier account; 1 user,,https://goshippo.com/pricing,2026-12-03
+plan,shippo,Shippo,Shipping Software,Pro,USD,19.00,17.08,,,"1-200 labels/mo; tiers up to 10,000; 10% off with annual billing",annual $205/yr; 5 users; own carrier account free,,https://goshippo.com/pricing,2026-12-05
+tier,shippo,Shippo,Shipping Software,Pro,USD,19.00,,200,labels,,annual $205/yr; 5 users; own carrier account free,,https://goshippo.com/pricing,2026-12-05
+tier,shippo,Shippo,Shipping Software,Pro,USD,29.00,,500,labels,,annual $205/yr; 5 users; own carrier account free,,https://goshippo.com/pricing,2026-12-05
+tier,shippo,Shippo,Shipping Software,Pro,USD,54.00,,1000,labels,,annual $205/yr; 5 users; own carrier account free,,https://goshippo.com/pricing,2026-12-05
+tier,shippo,Shippo,Shipping Software,Pro,USD,79.00,,2500,labels,,annual $205/yr; 5 users; own carrier account free,,https://goshippo.com/pricing,2026-12-05
+tier,shippo,Shippo,Shipping Software,Pro,USD,139.00,,5000,labels,,annual $205/yr; 5 users; own carrier account free,,https://goshippo.com/pricing,2026-12-05
+tier,shippo,Shippo,Shipping Software,Pro,USD,199.00,,10000,labels,,annual $205/yr; 5 users; own carrier account free,,https://goshippo.com/pricing,2026-12-05
+plan,shippo,Shippo,Shipping Software,Premier,USD,,,,,custom,contact sales,Custom pricing,https://goshippo.com/pricing,2026-12-03
+plan,shippypro,ShippyPro,Shipping Software,Pro500,EUR,49.00,,,,500 shipments/mo,Billed annually only; up to 10 carriers,,https://www.shippypro.com/en/pricing,2026-12-05
+plan,shippypro,ShippyPro,Shipping Software,Pro2000,EUR,159.20,,,,"2,000 shipments/mo",Billed annually only; regular price,,https://www.shippypro.com/en/pricing,2026-12-05
+plan,shippypro,ShippyPro,Shipping Software,Pro4000,EUR,207.00,,,,"4,000 shipments/mo",Billed annually only; regular price,,https://www.shippypro.com/en/pricing,2026-12-05
+plan,shippypro,ShippyPro,Shipping Software,Enterprise,EUR,,,,,Unlimited,Billed annually,Custom pricing,https://www.shippypro.com/en/pricing,2026-12-05
+plan,shipwire,Shipwire,Shipping Software,Fulfillment,USD,,,,,,,Quote only,https://www.shipwire.com/,2026-12-04
+plan,shopify-shipping,Shopify Shipping,Shipping Software,Included with any Shopify plan,USD,0.00,,,,Unlimited labels (Shopify orders only),,Included with Shopify plans,https://www.shopify.com/shipping,2026-12-04
+plan,stamps-com,Stamps.com,Shipping Software,Basic,USD,14.99,,,,25 stamps and 10 shipping labels/mo,1 user; no Certified or Registered Mail,,https://www.stamps.com/pricing/,2026-12-05
+plan,stamps-com,Stamps.com,Shipping Software,Professional,USD,29.99,,,,Unlimited labels and stamps,3 users; Certified and Registered Mail; international shipping,,https://www.stamps.com/pricing/,2026-12-05
+plan,stamps-com,Stamps.com,Shipping Software,Multi-Location,USD,49.99,,,,Unlimited labels; 2 locations included,10 users per location; more locations extra,,https://www.stamps.com/pricing/,2026-12-05
